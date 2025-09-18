@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <style>
+        .navbar {
+            background-color: #f2f2f2;
+            padding: 10px;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: bold;
+        }
+        .navbar a {
+            text-decoration: none;
+            color: rgb(90, 57, 181);
+            margin: 0 10px;
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 3px double black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: rgb(27, 186, 175);
+        }
+    </style>
+</head>
+<body>
+        <nav class="navbar">
+            <div class="navdiv">
+              <h1>My HTML Assignment</h1>
+                <div class="logo">
+                   Created by: Saba Shakir
+                </div>
+                <div class="menu">
+                   <a href="#about"> About Me |</a>
+                   <a href="#Education"> Education |</a>
+                   <a href="#Hobbies"> Hobbies |</a>
+                   <a href="#Contact"> Contact</a>
+               </div>
+           </div>
+        </nav>
+        <h2 id="about">About Me</h2>
+        <hr>
+    <p>Hello! My name is Saba. I am passionate about technology, music, and travel. I love exploring new places and meeting new people. In my free time, I enjoy reading books and watching movies.</p>
+    <h2 id="education">Education</h2>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Year</th>
+            <th>Class</th>
+            <th>Institute</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>2018</td>
+            <td>Matriculation</td>
+            <td>Iqra Hayat-ul-Islam</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>2020</td>
+            <td>Intermediate</td>
+            <td>Gov.Degree College block-K for women</td>
+            <td>B</td>
+        </tr>
+        <tr>
+            <td>2025</td>
+            <td>B.com</td>
+            <td>Allama Iqbal Open University</td>
+            <td>A</td>
+        </tr>
+    </table>
+    <h2 id="hobbies"> My Hobbies</h2>
+    <hr>
+    <ul>
+        <li>Reading</li>
+        <li>Traveling</li>
+        <li>Music</li>
+    </ul>
+    <h2 id="sports"> My favourite Sports</h2>
+    <hr>
+    <ol>
+        <li>Cricket</li>
+        <li>Football</li>
+        <li>Badminton</li>
+    </ol>
+    <h2 id="html">HTML</h2>
+    <hr>
+    <p>HTML stands for HyperText Markup Language. It is the standard language for creating web pages and web applications. HTML describes the structure of a web page using markup.</p>
+    <h2 id="css">CSS</h2>
+    <hr>
+    <p>CSS stands for Cascading Style Sheets. It is used to style and layout web pages. CSS allows you to apply styles such as colors, fonts, and spacing to HTML elements.</p>
+    <h2>My Favorite Audio & Video Song</h2>
+    <hr>
+    <audio src="" controls></audio>
+    <br>
+    <br>
+    <video src="" controls></video>
+    <br>
+    <br>
+    <h2 id="contact">Contact Me</h2>
+    <hr>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+        <label>Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br><br>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+        <input type="submit" value="Send">
+        <input type="reset" value="Reset">
+    </form>
+    <footer style="text-align: center; margin-top:20px; color:gray;">
+    <p>&copy; 2025 Saba Shakir All Rights Reserved.</p>
+        <p>Karachi, Pakistan</p>
+    </footer>
+</body>
+</html>
